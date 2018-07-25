@@ -20,3 +20,5 @@
 **`TX queue`** - TBD
 
 **`TX packets`** - counter of sent packages by "processing" core
+
+**`Drops`** - counter of drops, to get more info run command with option `--get-drop-stats`
