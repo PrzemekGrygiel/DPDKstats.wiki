@@ -7,7 +7,7 @@
 
 **`RX port`** - counter of received packages by logical port 
 
-**`RX queue`** - counter of pulled packages by PMD (pulling core)
+**`RX queue`** - counter of pulled packages by PMD in a queue (pulling core)
 
 **`RX queue errors`** - error counter of lcores, physical cores used for packages pulling starting from position 10
 
