@@ -29,4 +29,4 @@
 ![](https://github.com/PrzemekGrygiel/DPDKstats/blob/master/pictures/nic_to_vm.png)
 
 ## Packet flow from a VM to a NIC
-https://github.com/PrzemekGrygiel/DPDKstats/blob/master/pictures/vm_to_nic.png
+![](https://github.com/PrzemekGrygiel/DPDKstats/blob/master/pictures/vm_to_nic.png)
