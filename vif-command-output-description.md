@@ -7,7 +7,7 @@
 
 **`RX port`** - counter of received packets by logical port 
 
-**`RX queue`** - counter of inter core communication queues usege
+**`RX queue`** - counter of inter core communication queues usage
 
 **`RX queue errors`** - error counter of lcores queues usage, physical cores used for packets pulling starting from position 10
 
@@ -17,7 +17,7 @@
 
 **`TX port`** - counter of sent packets by logical port 
 
-**`TX queue`** - counter of inter core communication queues usege
+**`TX queue`** - counter of inter core communication queues usage
 
 **`TX queue errors`** - error counter of lcores queues usage, physical cores used for packets pulling starting from position 10
 
